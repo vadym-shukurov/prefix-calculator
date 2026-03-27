@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="0.049" tests="126" failures="0">
+  <testsuite name="Calculator" timestamp="2026-03-27T10:35:20" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Calculator" timestamp="2026-03-27T10:35:20" tests="126" file="/Users/vadym.shukurov/Downloads/Calculator/53f721e8-07b8-4269-a583-4beca777d5b7/test/app.test.js" time="0.043" failures="0">
+    <testcase name="returns zero" time="0.000" classname="Calculator returns zero">
+    </testcase>
+    <testcase name="handles a single positive literal" time="0.001" classname="Calculator handles a single positive literal">
+    </testcase>
+    <testcase name="handles a single negative literal" time="0.000" classname="Calculator handles a single negative literal">
+    </testcase>
+    <testcase name="calculates addition" time="0.001" classname="Calculator calculates addition">
+    </testcase>
+    <testcase name="calculates subtraction and multiplication" time="0.000" classname="Calculator calculates subtraction and multiplication">
+    </testcase>
+    <testcase name="calculates addition and multiplication" time="0.001" classname="Calculator calculates addition and multiplication">
+    </testcase>
+    <testcase name="calculates without space after operator" time="0.000" classname="Calculator calculates without space after operator">
+    </testcase>
+    <testcase name="calculates with compact first operand" time="0.000" classname="Calculator calculates with compact first operand">
+    </testcase>
+    <testcase name="treats &apos;-&apos; as operator when separated" time="0.000" classname="Calculator treats &apos;-&apos; as operator when separated">
+    </testcase>
+    <testcase name="treats &apos;-&apos; as unary sign when attached" time="0.001" classname="Calculator treats &apos;-&apos; as unary sign when attached">
+    </testcase>
+    <testcase name="handles negative operand without space after operator" time="0.000" classname="Calculator handles negative operand without space after operator">
+    </testcase>
+    <testcase name="handles nested negative operand" time="0.000" classname="Calculator handles nested negative operand">
+    </testcase>
+    <testcase name="calculates + 1 2" time="0.000" classname="Calculator calculates + 1 2">
+    </testcase>
+    <testcase name="calculates - 10 3" time="0.000" classname="Calculator calculates - 10 3">
+    </testcase>
+    <testcase name="calculates * 7 6" time="0.000" classname="Calculator calculates * 7 6">
+    </testcase>
+    <testcase name="calculates / 8 2" time="0.000" classname="Calculator calculates / 8 2">
+    </testcase>
+    <testcase name="calculates / 7 2" time="0.000" classname="Calculator calculates / 7 2">
+    </testcase>
+    <testcase name="calculates + -5 8" time="0.000" classname="Calculator calculates + -5 8">
+    </testcase>
+    <testcase name="calculates - -5 -8" time="0.000" classname="Calculator calculates - -5 -8">
+    </testcase>
+    <testcase name="calculates * -3 4" time="0.000" classname="Calculator calculates * -3 4">
+    </testcase>
+    <testcase name="calculates / -9 3" time="0.000" classname="Calculator calculates / -9 3">
+    </testcase>
+    <testcase name="calculates + 0 0" time="0.000" classname="Calculator calculates + 0 0">
+    </testcase>
+    <testcase name="calculates * 0 5" time="0.000" classname="Calculator calculates * 0 5">
+    </testcase>
+    <testcase name="calculates - 0 5" time="0.000" classname="Calculator calculates - 0 5">
+    </testcase>
+    <testcase name="calculates + 1 * 2 3" time="0.000" classname="Calculator calculates + 1 * 2 3">
+    </testcase>
+    <testcase name="calculates - * 2 3 4" time="0.000" classname="Calculator calculates - * 2 3 4">
+    </testcase>
+    <testcase name="calculates * + 1 2 + 3 4" time="0.000" classname="Calculator calculates * + 1 2 + 3 4">
+    </testcase>
+    <testcase name="calculates + * 2 3 * 4 5" time="0.000" classname="Calculator calculates + * 2 3 * 4 5">
+    </testcase>
+    <testcase name="calculates / + 8 2 * 2 5" time="0.000" classname="Calculator calculates / + 8 2 * 2 5">
+    </testcase>
+    <testcase name="calculates - / 9 3 + 1 2" time="0.000" classname="Calculator calculates - / 9 3 + 1 2">
+    </testcase>
+    <testcase name="calculates + + + 1 2 3 4" time="0.000" classname="Calculator calculates + + + 1 2 3 4">
+    </testcase>
+    <testcase name="calculates * * 2 2 * 3 3" time="0.000" classname="Calculator calculates * * 2 2 * 3 3">
+    </testcase>
+    <testcase name="calculates / * 6 5 - 9 7" time="0.000" classname="Calculator calculates / * 6 5 - 9 7">
+    </testcase>
+    <testcase name="calculates - + 1 2 + 3 4" time="0.000" classname="Calculator calculates - + 1 2 + 3 4">
+    </testcase>
+    <testcase name="calculates + / 8 4 / 9 3" time="0.000" classname="Calculator calculates + / 8 4 / 9 3">
+    </testcase>
+    <testcase name="calculates * - 5 2 + 1 1" time="0.000" classname="Calculator calculates * - 5 2 + 1 1">
+    </testcase>
+    <testcase name="calculates / - 10 4 3" time="0.000" classname="Calculator calculates / - 10 4 3">
+    </testcase>
+    <testcase name="calculates * + 1 * 2 3 - 10 4" time="0.000" classname="Calculator calculates * + 1 * 2 3 - 10 4">
+    </testcase>
+    <testcase name="calculates / + * 2 3 * 4 5 + 6 7" time="0.000" classname="Calculator calculates / + * 2 3 * 4 5 + 6 7">
+    </testcase>
+    <testcase name="calculates + 1.5 2.25" time="0.000" classname="Calculator calculates + 1.5 2.25">
+    </testcase>
+    <testcase name="calculates * -1.5 2" time="0.000" classname="Calculator calculates * -1.5 2">
+    </testcase>
+    <testcase name="calculates / 5 2" time="0.000" classname="Calculator calculates / 5 2">
+    </testcase>
+    <testcase name="calculates +3 4" time="0.000" classname="Calculator calculates +3 4">
+    </testcase>
+    <testcase name="calculates *-2 3" time="0.000" classname="Calculator calculates *-2 3">
+    </testcase>
+    <testcase name="calculates /12 3" time="0.000" classname="Calculator calculates /12 3">
+    </testcase>
+    <testcase name="calculates *+3 4 5" time="0.000" classname="Calculator calculates *+3 4 5">
+    </testcase>
+    <testcase name="calculates +	3
+4" time="0.000" classname="Calculator calculates +	3
+4">
+    </testcase>
+    <testcase name="calculates    *  3   2   " time="0.001" classname="Calculator calculates    *  3   2   ">
+    </testcase>
+    <testcase name="calculates + .5 2" time="0.000" classname="Calculator calculates + .5 2">
+    </testcase>
+    <testcase name="calculates + 5. 2" time="0.000" classname="Calculator calculates + 5. 2">
+    </testcase>
+    <testcase name="calculates * 2. 3" time="0.000" classname="Calculator calculates * 2. 3">
+    </testcase>
+    <testcase name="calculates + 1e3 2" time="0.000" classname="Calculator calculates + 1e3 2">
+    </testcase>
+    <testcase name="calculates * -2E2 3" time="0.000" classname="Calculator calculates * -2E2 3">
+    </testcase>
+    <testcase name="calculates + -1e-2 0.1" time="0.000" classname="Calculator calculates + -1e-2 0.1">
+    </testcase>
+    <testcase name="calculates + +2 3" time="0.000" classname="Calculator calculates + +2 3">
+    </testcase>
+    <testcase name="calculates + + 2 3 4" time="0.000" classname="Calculator calculates + + 2 3 4">
+    </testcase>
+    <testcase name="calculates *2+3 4" time="0.000" classname="Calculator calculates *2+3 4">
+    </testcase>
+    <testcase name="calculates /6+1 2" time="0.000" classname="Calculator calculates /6+1 2">
+    </testcase>
+    <testcase name="calculates --2 3" time="0.000" classname="Calculator calculates --2 3">
+    </testcase>
+    <testcase name="calculates - -2 -3" time="0.000" classname="Calculator calculates - -2 -3">
+    </testcase>
+    <testcase name="calculates + 1000000000000000 1000000000000000" time="0.000" classname="Calculator calculates + 1000000000000000 1000000000000000">
+    </testcase>
+    <testcase name="calculates + 0.1 0.2" time="0.000" classname="Calculator calculates + 0.1 0.2">
+    </testcase>
+    <testcase name="calculates + 1 2" time="0.000" classname="Calculator calculates + 1 2">
+    </testcase>
+    <testcase name="calculates + 2 3" time="0.000" classname="Calculator calculates + 2 3">
+    </testcase>
+    <testcase name="calculates + 3 4" time="0.000" classname="Calculator calculates + 3 4">
+    </testcase>
+    <testcase name="calculates + 4 5" time="0.000" classname="Calculator calculates + 4 5">
+    </testcase>
+    <testcase name="calculates + 5 6" time="0.000" classname="Calculator calculates + 5 6">
+    </testcase>
+    <testcase name="calculates + 6 7" time="0.000" classname="Calculator calculates + 6 7">
+    </testcase>
+    <testcase name="calculates + 7 8" time="0.000" classname="Calculator calculates + 7 8">
+    </testcase>
+    <testcase name="calculates + 8 9" time="0.000" classname="Calculator calculates + 8 9">
+    </testcase>
+    <testcase name="calculates + 9 10" time="0.000" classname="Calculator calculates + 9 10">
+    </testcase>
+    <testcase name="calculates + 10 11" time="0.000" classname="Calculator calculates + 10 11">
+    </testcase>
+    <testcase name="calculates * 1 3" time="0.000" classname="Calculator calculates * 1 3">
+    </testcase>
+    <testcase name="calculates * 2 4" time="0.000" classname="Calculator calculates * 2 4">
+    </testcase>
+    <testcase name="calculates * 3 5" time="0.000" classname="Calculator calculates * 3 5">
+    </testcase>
+    <testcase name="calculates * 4 6" time="0.000" classname="Calculator calculates * 4 6">
+    </testcase>
+    <testcase name="calculates * 5 7" time="0.000" classname="Calculator calculates * 5 7">
+    </testcase>
+    <testcase name="calculates * 6 8" time="0.000" classname="Calculator calculates * 6 8">
+    </testcase>
+    <testcase name="calculates * 7 9" time="0.000" classname="Calculator calculates * 7 9">
+    </testcase>
+    <testcase name="calculates * 8 10" time="0.000" classname="Calculator calculates * 8 10">
+    </testcase>
+    <testcase name="calculates * 9 11" time="0.000" classname="Calculator calculates * 9 11">
+    </testcase>
+    <testcase name="calculates * 10 12" time="0.000" classname="Calculator calculates * 10 12">
+    </testcase>
+    <testcase name="calculates - * 1 3 + 1 1" time="0.000" classname="Calculator calculates - * 1 3 + 1 1">
+    </testcase>
+    <testcase name="calculates - * 2 3 + 2 1" time="0.000" classname="Calculator calculates - * 2 3 + 2 1">
+    </testcase>
+    <testcase name="calculates - * 3 3 + 3 1" time="0.000" classname="Calculator calculates - * 3 3 + 3 1">
+    </testcase>
+    <testcase name="calculates - * 4 3 + 4 1" time="0.000" classname="Calculator calculates - * 4 3 + 4 1">
+    </testcase>
+    <testcase name="calculates - * 5 3 + 5 1" time="0.000" classname="Calculator calculates - * 5 3 + 5 1">
+    </testcase>
+    <testcase name="calculates - * 6 3 + 6 1" time="0.000" classname="Calculator calculates - * 6 3 + 6 1">
+    </testcase>
+    <testcase name="calculates - * 7 3 + 7 1" time="0.000" classname="Calculator calculates - * 7 3 + 7 1">
+    </testcase>
+    <testcase name="calculates - * 8 3 + 8 1" time="0.000" classname="Calculator calculates - * 8 3 + 8 1">
+    </testcase>
+    <testcase name="calculates - * 9 3 + 9 1" time="0.000" classname="Calculator calculates - * 9 3 + 9 1">
+    </testcase>
+    <testcase name="calculates - * 10 3 + 10 1" time="0.000" classname="Calculator calculates - * 10 3 + 10 1">
+    </testcase>
+    <testcase name="calculates / + 1 1 * 1 2" time="0.000" classname="Calculator calculates / + 1 1 * 1 2">
+    </testcase>
+    <testcase name="calculates / + 2 2 * 2 2" time="0.000" classname="Calculator calculates / + 2 2 * 2 2">
+    </testcase>
+    <testcase name="calculates / + 3 3 * 3 2" time="0.000" classname="Calculator calculates / + 3 3 * 3 2">
+    </testcase>
+    <testcase name="calculates / + 4 4 * 4 2" time="0.000" classname="Calculator calculates / + 4 4 * 4 2">
+    </testcase>
+    <testcase name="calculates / + 5 5 * 5 2" time="0.000" classname="Calculator calculates / + 5 5 * 5 2">
+    </testcase>
+    <testcase name="calculates / + 6 6 * 6 2" time="0.000" classname="Calculator calculates / + 6 6 * 6 2">
+    </testcase>
+    <testcase name="calculates / + 7 7 * 7 2" time="0.000" classname="Calculator calculates / + 7 7 * 7 2">
+    </testcase>
+    <testcase name="calculates / + 8 8 * 8 2" time="0.000" classname="Calculator calculates / + 8 8 * 8 2">
+    </testcase>
+    <testcase name="calculates / + 9 9 * 9 2" time="0.000" classname="Calculator calculates / + 9 9 * 9 2">
+    </testcase>
+    <testcase name="calculates / + 10 10 * 10 2" time="0.000" classname="Calculator calculates / + 10 10 * 10 2">
+    </testcase>
+    <testcase name="handles deep recursion" time="0.000" classname="Calculator handles deep recursion">
+    </testcase>
+    <testcase name="handles very deep recursion" time="0.000" classname="Calculator handles very deep recursion">
+    </testcase>
+    <testcase name="handles division by zero" time="0.000" classname="Calculator handles division by zero">
+    </testcase>
+    <testcase name="handles nested division by zero" time="0.000" classname="Calculator handles nested division by zero">
+    </testcase>
+    <testcase name="throws on empty expression" time="0.000" classname="Calculator throws on empty expression">
+    </testcase>
+    <testcase name="throws on whitespace-only expression" time="0.000" classname="Calculator throws on whitespace-only expression">
+    </testcase>
+    <testcase name="throws on missing operand" time="0.000" classname="Calculator throws on missing operand">
+    </testcase>
+    <testcase name="throws on missing nested operand" time="0.001" classname="Calculator throws on missing nested operand">
+    </testcase>
+    <testcase name="throws on extra tokens" time="0.000" classname="Calculator throws on extra tokens">
+    </testcase>
+    <testcase name="throws on invalid number" time="0.000" classname="Calculator throws on invalid number">
+    </testcase>
+    <testcase name="throws on invalid decimal" time="0.000" classname="Calculator throws on invalid decimal">
+    </testcase>
+    <testcase name="throws on trailing dot without digits in exponent" time="0.000" classname="Calculator throws on trailing dot without digits in exponent">
+    </testcase>
+    <testcase name="throws on malformed exponent sign" time="0.000" classname="Calculator throws on malformed exponent sign">
+    </testcase>
+    <testcase name="throws on malformed exponent digits" time="0.000" classname="Calculator throws on malformed exponent digits">
+    </testcase>
+    <testcase name="throws on invalid leading exponent" time="0.000" classname="Calculator throws on invalid leading exponent">
+    </testcase>
+    <testcase name="throws on double plus sign" time="0.000" classname="Calculator throws on double plus sign">
+    </testcase>
+    <testcase name="throws on mixed signs without operator" time="0.000" classname="Calculator throws on mixed signs without operator">
+    </testcase>
+    <testcase name="throws on invalid symbol in number" time="0.000" classname="Calculator throws on invalid symbol in number">
+    </testcase>
+    <testcase name="throws on dangling operator in compact sequence" time="0.000" classname="Calculator throws on dangling operator in compact sequence">
+    </testcase>
+    <testcase name="throws on compact chain missing operand" time="0.000" classname="Calculator throws on compact chain missing operand">
+    </testcase>
+    <testcase name="throws on ambiguous chained negatives without spacing" time="0.000" classname="Calculator throws on ambiguous chained negatives without spacing">
+    </testcase>
+    <testcase name="throws on unsupported operator token" time="0.000" classname="Calculator throws on unsupported operator token">
+    </testcase>
+    <testcase name="throws on unexpected character" time="0.000" classname="Calculator throws on unexpected character">
+    </testcase>
+    <testcase name="throws on empty parentheses" time="0.000" classname="Calculator throws on empty parentheses">
+    </testcase>
+  </testsuite>
+</testsuites>
